@@ -1,1 +1,26 @@
+body {
+    background-color: #F5F5FB;
+    color: #2E3446;
+    line-height: 1.6;
+}
 
+main {
+    background-color: #FBFAFE;
+}
+
+header li{ 
+    list-style-type: none;
+    border: thin black solid;
+}
+
+footer li{ 
+    list-style-type: none;
+    border-left: thin #55637c solid;
+    border-right: thin #55637c solid;
+    background-color: #364561;
+    color: #F5F5FB;
+}
+footer{
+    
+    background-color: #364561;
+}

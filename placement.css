@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    flex-wrap: wrap;
+}
+main{
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 2em;
+    padding: 1em;
+}
+header{ 
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px;
+} 
+header ul, header nav, footer nav, footer ul{ 
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1em;
+} 
+header li{ 
+    flex-basis: 32%;
+    flex-grow: 1;
+    text-align: center;
+}
+footer ul{
+    margin: 0;
+    padding: 0;
+}
+footer {
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+}
+footer li{ 
+    flex-basis: 15%;
+    flex-grow: 1;
+    text-align: center;
+}
