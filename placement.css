@@ -16,18 +16,21 @@ header{
     display: flex;
     flex-wrap: wrap;
     padding: 0px;
+    margin-bottom: 0;
 } 
 header ul, header nav, footer nav, footer ul{ 
     flex-basis: 100%;
     flex-grow: 1;
     display: flex;
     flex-wrap: wrap;
-    padding: 1em;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
 } 
 header li{ 
-    flex-basis: 32%;
+    flex-basis: 20%;
     flex-grow: 1;
     text-align: center;
+    margin: 1em;
 }
 footer ul{
     margin: 0;
@@ -44,4 +47,9 @@ footer li{
     flex-basis: 15%;
     flex-grow: 1;
     text-align: center;
+}
+
+h1 {
+    flex-basis: 100%;
+    flex-grow: 1;
 }

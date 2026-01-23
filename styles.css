@@ -1,26 +1,40 @@
 body {
-    background-color: #F5F5FB;
+    background-color: #f0f0fa;
     color: #2E3446;
     line-height: 1.6;
 }
 
 main {
-    background-color: #FBFAFE;
+    background-color: #ffffff;
 }
 
-header li{ 
+header li, header a { 
     list-style-type: none;
-    border: thin black solid;
+    background-color: #364561;
+    color: #F5F5FB;
+    border-radius: 0.5em;
 }
 
-footer li{ 
+footer li { 
     list-style-type: none;
     border-left: thin #55637c solid;
     border-right: thin #55637c solid;
-    background-color: #364561;
     color: #F5F5FB;
 }
 footer{
     
     background-color: #364561;
+}
+
+footer a {
+    color: #F5F5FB;
+}
+
+h1{
+    text-align: center;
+    color: #19326C;
+}
+
+header {
+    background-color: #ffffff;
 }
