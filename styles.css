@@ -8,7 +8,7 @@ main {
     background-color: #ffffff;
 }
 
-header li, header a { 
+header a:hover{ 
     list-style-type: none;
     background-color: #364561;
     color: #F5F5FB;
@@ -33,6 +33,7 @@ footer a {
 h1{
     text-align: center;
     color: #19326C;
+    border-bottom: thin #cccccc solid;
 }
 
 header {
