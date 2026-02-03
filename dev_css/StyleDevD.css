@@ -1,0 +1,29 @@
+nav li{
+    border: thin solid black;
+    width: 100%;
+    margin: 0;
+}
+li{
+    list-style: none;
+}
+footer{
+    border: thin solid black;
+    width: 100%;
+    margin: 0;
+}
+aside{
+    border: thin solid black;
+    padding: 1em;
+    margin: 1em;
+    height: fit-content;
+}
+
+h2,p {
+    color: black;
+}
+footer p{
+    color: black;
+}
+aside h2, aside p{
+    color: black;
+}
