@@ -9,6 +9,7 @@ main{
     flex-wrap: wrap;
     margin: 2em;
     padding: 2em;
+    border-radius: 1em;
 }
 header{ 
     flex-basis: 100%;
@@ -17,10 +18,18 @@ header{
     flex-wrap: wrap;
     padding: 0px;
     margin-bottom: 0;
+    height: 12em;
 } 
-header a {
+header li {
     flex-basis: 15%;
     flex-grow: 1;
+
+    align-items: center;
+    justify-content: center;
+}
+header li a{
+    align-items: center;
+    justify-content: center;
 }
 header ul, header nav, footer nav, footer ul{ 
     flex-basis: 100%;

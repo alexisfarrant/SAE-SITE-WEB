@@ -7,12 +7,28 @@ body {
 main {
     background-color: #ffffff;
 }
+header a{
+    list-style-type: none;
+    background-color: #ffffff;
+    border-bottom: thick #ffffff solid;
+    border-radius: 0 0 5px 5px;
+}
 
-header a:hover{ 
+
+
+header a:hover{
+    list-style-type: none;
+    background-color: #ffffff;
+    border-bottom: thick #364561 solid;
+    border-radius: 0 0 5px 5px;
+}
+
+.page_actuelle{ 
     list-style-type: none;
     background-color: #364561;
     color: #F5F5FB;
     border-radius: 0.5em;
+    border-bottom: thick #364561 solid;
 }
 
 footer li { 
