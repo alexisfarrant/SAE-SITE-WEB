@@ -11,7 +11,7 @@ footer{
     width: 100%;
     margin: 0;
 }
-aside{
+.asideDevD{
     border: thin solid black;
     padding: 1em;
     margin: 1em;
@@ -24,6 +24,6 @@ h2,p {
 footer p{
     color: black;
 }
-aside h2, aside p{
+.asideDevD h2, .asideDevD p{
     color: black;
 }

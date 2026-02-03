@@ -1,14 +1,16 @@
- main{
+ .mainDevD{
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   padding: 5px;
+  gap: 20px;
 }
 
 header img{
     width: 100%;
 }
 
-.articles{
+.articlesDevD{
     display: flex;
     flex-direction: column; 
     width: 70%;  
@@ -16,13 +18,13 @@ header img{
     padding-top: 4rem;
 }
 
-.articles > h2{
+.articlesDevD > h2{
     position: absolute;
     top: 0;
     left: 0;
 }
 
-.articles article{
+.articlesDevD article{
     position: relative;
     width: 100%;
     display: flex;
@@ -32,16 +34,16 @@ header img{
       
 }
 
-.articles article:nth-child(even){
+.articlesDevD article:nth-child(even){
     align-items: start;
 }
 
-.articles section{
+.articlesDevD section{
     display: flex;
     flex-direction: column;
 }
 
-.articles img {
+.articlesDevD img {
     width: 300px;
     height: 300px;
     object-fit: contain;
@@ -49,7 +51,7 @@ header img{
     top: 0;
     right: 0;
 }
-.articles article:nth-child(odd) img{
+.articlesDevD article:nth-child(odd) img{
     left: 0;
 }
 
@@ -67,10 +69,14 @@ section p{
     margin-top: 10px;
 }
 
-aside{
+.asideDevD{
   display: flex;
   flex-direction: column;
   flex-basis: 30%;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+  width: 250px;
   
 }
 
@@ -99,7 +105,7 @@ footer{
     margin-top: 2em;
 }
 
-aside a{
+.asideDevD a{
     text-decoration: none;
     color: inherit;
 }
