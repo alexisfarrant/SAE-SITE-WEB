@@ -12,6 +12,7 @@ header a{
     background-color: #ffffff;
     border-bottom: thick #ffffff solid;
     border-radius: 0 0 5px 5px;
+    color: #364561;
 }
 
 
@@ -30,6 +31,14 @@ header a:hover{
     border-radius: 0.5em;
     border-bottom: thick #364561 solid;
 }
+.page_actuelle:hover{ 
+    list-style-type: none;
+    background-color: #364561;
+    color: #F5F5FB;
+    border-radius: 0.5em;
+    border-bottom: thick #364561 solid;
+}
+
 
 footer li { 
     list-style-type: none;
@@ -54,4 +63,7 @@ h1{
 
 header {
     background-color: #ffffff;
+}
+p, h2{
+    flex-basis: 100%;
 }
