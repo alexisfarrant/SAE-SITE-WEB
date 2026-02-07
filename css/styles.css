@@ -51,7 +51,7 @@ footer{
     background-color: #364561;
 }
 
-footer a {
+footer p {
     color: #F5F5FB;
 }
 
@@ -66,4 +66,173 @@ header {
 }
 p, h2{
     flex-basis: 100%;
+}
+
+/* doryan */
+
+ .headerDevD h1{
+    flex-grow: 1;
+    text-align: center;
+    color: #19326C;
+    border-bottom: thin #cccccc solid;
+}
+
+.headerDevD {
+background-color: #ffffff;
+}
+
+
+.articleDevD{
+    background-color: #364561;
+    border-radius: 25px;
+    padding: 1em;
+    
+}
+.articleDevD p, .articleDevD h2{
+    color: #ffffff;
+}
+
+
+.bodyDevD {
+
+    background-color: #f0f0fa;
+    
+color: #2E3446;
+
+line-height: 1.6;
+
+}
+
+.mainDevD {
+    
+background-color: #ffffff;
+}
+
+
+
+.footerDevD{
+    border: thin solid black;
+    width: 100%;
+    margin: 0;
+    background-color: #364561;
+}
+.footerDevD p{
+    color: #ffffff;
+}
+.asideDevD{
+    border: thin solid black;
+    padding: 1em;
+    margin: 1em;
+    height: fit-content;
+}
+
+/*alban*/
+
+
+ .headerGA h1{
+    flex-grow: 1;
+    text-align: center;
+    color: #19326C;
+    border-bottom: thin #cccccc solid;
+}
+
+.headerGA {
+background-color: #ffffff;
+}
+
+
+.articleGA{
+    background-color: #364561;
+    border-radius: 25px;
+    
+}
+.articleGA p, .articleGA h2{
+    color: #ffffff;
+}
+
+
+.bodyGA {
+
+    background-color: #f0f0fa;
+    
+    color: #2E3446;
+
+    line-height: 1.6;
+
+}
+
+.mainGA {
+    
+    background-color: #ffffff;
+
+}
+header a{
+
+    list-style-type: none;
+
+    background-color: #ffffff;
+
+    border-bottom: thick #ffffff solid;
+
+    border-radius: 0 0 5px 5px;
+
+}
+
+header a:hover{
+
+    list-style-type: none;
+
+    background-color: #ffffff;
+
+    border-bottom: thick #364561 solid;
+
+    border-radius: 0 0 5px 5px;
+
+}
+
+
+
+
+.page_actuelle{
+    
+    list-style-type: none;
+
+    background-color: #364561;
+    
+    color: #F5F5FB;
+    
+    border-radius: 0.5em;
+
+    border-bottom: thick #364561 solid;
+
+}
+
+.page_actuelle:hover{
+    
+    list-style-type: none;
+    
+    background-color: #364561;
+
+    color: #F5F5FB;
+
+    border-radius: 0.5em;
+
+    border-bottom: thick #364561 solid;
+
+}
+
+.footerGA{
+    border: thin solid black;
+    width: 100%;
+    margin: 0;
+    background-color: #364561;
+}
+.footerGA p{
+    color: #ffffff;
+}
+.asideGA{
+    border: thin solid black;
+    padding: 1em;
+    margin: 1em;
+    height: fit-content;
 }

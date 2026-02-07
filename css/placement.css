@@ -143,7 +143,7 @@ h1 {
 .asideDevD{
   display: flex;
   flex-direction: column;
-  flex-basis: 30%;
+  flex-basis: 20%;
   position: sticky;
   top: 2%;
   height: fit-content;
@@ -223,6 +223,164 @@ flex-wrap: wrap;
 
 }
 .footerDevD{
+    text-align: center;
+    font-size: small;
+    margin-top: 2em;
+}
+
+
+/* alban*/
+ .mainGA{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5px;
+    gap: 20px;
+}
+
+
+.divGA{
+    flex: 1;
+}
+
+.sectionGA{
+    display: flex;
+    flex-direction: column; 
+    width: 70%;  
+    position: relative; 
+    padding-top: 4rem;
+    align-items: flex-start;
+    gap: 2%;
+    margin-right: 1rem;
+}
+
+.sectionGA > h2{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+}
+
+.sectionGA section{
+    display: flex;
+    flex-direction: column;
+}
+.sectionGA article{
+    display: flex;
+    gap: 3%;
+    align-items: flex-start;
+    margin-bottom: 4%;
+    padding: 1em;
+}
+
+
+.sectionGA article:nth-child(odd){
+    flex-direction: row-reverse;
+}
+
+.sectionGA article:nth-child(even){
+    flex-direction: row;
+}
+
+.sectionGA img{
+    width: 30%;
+    height: auto;
+    flex-shrink: 0;
+    margin-top: 2%;
+    margin-right: 1%;
+}
+
+.sectionGA p{
+    margin-top: 1%;
+}
+
+.articleGA h2, .articleGA p{
+    width: 70%;
+
+}
+
+.asideGA{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 20%;
+  position: sticky;
+  top: 2%;
+  height: fit-content;
+  width: 25%;
+  
+}
+
+.asideGA a{
+    text-decoration: none;
+    color: inherit;
+}
+ .headerGA{
+
+flex-basis: 100%;
+
+flex-grow: 1;
+
+display: flex;
+
+flex-wrap: wrap;
+
+padding: 0px;
+
+margin-bottom: 0;
+
+}
+
+.headerGA li {
+
+flex-basis: 15%;
+
+flex-grow: 1;
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+.headerGA li a{
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+.headerGA ul, .headerGA nav{
+
+    flex-basis: 100%;
+
+    flex-grow: 1;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    padding-left: 0.5em;
+
+    padding-right: 0.5em;
+
+}
+
+.headerGA li{
+
+    flex-basis: 20%;
+
+    flex-grow: 1;
+
+    text-align: center;
+
+    margin: 1em;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+}
+.footerGA{
     text-align: center;
     font-size: small;
     margin-top: 2em;
