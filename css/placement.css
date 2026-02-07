@@ -1,0 +1,229 @@
+body {
+    display: flex;
+    flex-wrap: wrap;
+}
+main{
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 2em;
+    padding: 2em;
+    border-radius: 1em;
+}
+header{ 
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px;
+    margin-bottom: 0;
+    
+} 
+header li {
+    flex-basis: 15%;
+    flex-grow: 1;
+
+    align-items: center;
+    justify-content: center;
+}
+header li a{
+    align-items: center;
+    justify-content: center;
+}
+header ul, header nav, footer nav, footer ul{ 
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+} 
+header li{ 
+    flex-basis: 20%;
+    flex-grow: 1;
+    text-align: center;
+    margin: 1em;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+footer ul{
+    margin: 0;
+    padding: 0;
+}
+footer {
+    flex-basis: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+}
+footer li{ 
+    flex-basis: 15%;
+    flex-grow: 1;
+    text-align: center;
+}
+
+h1 {
+    flex-basis: 100%;
+    flex-grow: 1;
+}
+
+
+/*section doryan*/
+
+ .mainDevD{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 5px;
+  gap: 20px;
+}
+
+
+.divDevD{
+    flex: 1;
+}
+
+.sectionDevD{
+    display: flex;
+    flex-direction: column; 
+    width: 70%;  
+    position: relative; 
+    padding-top: 4rem;
+    align-items: flex-start;
+    gap: 2%;
+    margin-right: 1rem;
+}
+
+.sectionDevD > h2{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+}
+
+.sectionDevD section{
+    display: flex;
+    flex-direction: column;
+}
+.sectionDevD article{
+    display: flex;
+    gap: 3%;
+    align-items: flex-start;
+    margin-bottom: 4%;
+}
+
+
+.sectionDevD article:nth-child(odd){
+    flex-direction: row-reverse;
+}
+
+.sectionDevD article:nth-child(even){
+    flex-direction: row;
+}
+
+.sectionDevD img{
+    width: 30%;
+    height: auto;
+    flex-shrink: 0;
+    margin-top: 2%;
+    margin-right: 1%;
+}
+
+.sectionDevD p{
+    margin-top: 1%;
+}
+
+.articleDevD h2, .articleDevD p{
+    width: 70%;
+
+}
+
+.asideDevD{
+  display: flex;
+  flex-direction: column;
+  flex-basis: 30%;
+  position: sticky;
+  top: 2%;
+  height: fit-content;
+  width: 25%;
+  
+}
+
+.asideDevD a{
+    text-decoration: none;
+    color: inherit;
+}
+ .headerDevD{
+
+flex-basis: 100%;
+
+flex-grow: 1;
+
+display: flex;
+
+flex-wrap: wrap;
+
+padding: 0px;
+
+margin-bottom: 0;
+
+}
+
+.headerDevD li {
+
+flex-basis: 15%;
+
+flex-grow: 1;
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+.headerDevD li a{
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+.headerDevD ul, .headerDevD nav{
+
+flex-basis: 100%;
+
+flex-grow: 1;
+
+display: flex;
+
+flex-wrap: wrap;
+
+padding-left: 0.5em;
+
+padding-right: 0.5em;
+
+}
+
+.headerDevD li{
+
+flex-basis: 20%;
+
+flex-grow: 1;
+
+text-align: center;
+
+margin: 1em;
+
+display: flex;
+
+flex-wrap: wrap;
+
+}
+.footerDevD{
+    text-align: center;
+    font-size: small;
+    margin-top: 2em;
+}
