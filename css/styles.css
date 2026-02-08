@@ -1,3 +1,5 @@
+/*alexis*/
+
 body {
     background-color: #f0f0fa;
     color: #2E3446;
@@ -190,37 +192,6 @@ header a:hover{
 
 }
 
-
-
-
-.page_actuelle{
-    
-    list-style-type: none;
-
-    background-color: #364561;
-    
-    color: #F5F5FB;
-    
-    border-radius: 0.5em;
-
-    border-bottom: thick #364561 solid;
-
-}
-
-.page_actuelle:hover{
-    
-    list-style-type: none;
-    
-    background-color: #364561;
-
-    color: #F5F5FB;
-
-    border-radius: 0.5em;
-
-    border-bottom: thick #364561 solid;
-
-}
-
 .footerGA{
     border: thin solid black;
     width: 100%;
@@ -235,4 +206,68 @@ header a:hover{
     padding: 1em;
     margin: 1em;
     height: fit-content;
+}
+
+/*anthony*/
+.headerCyber h1{
+    flex-grow: 1;
+    text-align: center;
+    color: #19326C;
+    border-bottom: thin #cccccc solid;
+}
+
+.headerCyber {
+background-color: #ffffff;
+}
+
+
+.sectionCyber article:nth-child(odd){
+    background-color: #364561;
+    color: white;
+}
+
+.sectionCyber article:nth-child(even){
+    background-color: white;
+    color : black
+}
+
+
+
+
+
+.bodyCyber {
+    background-color: #f0f0fa;
+    color: #2E3446;
+    line-height: 1.6;
+}
+
+.mainCyber {
+    
+background-color: #ffffff;
+
+}
+
+
+
+.footerCyber{
+    border: thin solid black;
+    width: 100%;
+    margin: 0;
+    background-color: #364561;
+}
+.footerCyber p{
+    color: #ffffff;
+}
+.asideCyber{
+    border: thin solid black;
+    padding: 1em;
+    margin: 1em;
+    height: fit-content;
+}
+
+
+.introCyber, .ConcluCyber{
+    border: 2px solid #19326C;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
 }
